@@ -163,10 +163,6 @@ or
 ```
 sudo grub2-mkconfig -o BOOT_GRUB_LOCATION/grub.cfg
 ```
-or for Fedora
-```
-sudo grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
-```
 
 > **⚠ WARNING**
 
