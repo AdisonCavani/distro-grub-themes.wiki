@@ -168,7 +168,10 @@ or for Fedora
 sudo grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg
 ```
 
-**WARNING: these commands may not work for you. Your GRUB config directory may vary depending on your distribution.**
+> **⚠ WARNING**
+
+> These commands may not work for you.
+> Your GRUB config directory may vary depending on your distribution.
 
 #### Note:
 KDE Neon's default theme is set in a separate file that overrides any theme changes you make. Run the following to disable the default GRUB theme:
